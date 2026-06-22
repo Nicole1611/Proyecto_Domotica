@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* LOGIN */
+.login {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    background: #1976d2;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #125ea8;
+}
+
+/* SECCIONES */
+section {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* LUCES */
+.luz {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    width: 160px;
+}
+
+.on {
+    background: #4CAF50;
+    color: white;
+}
+
+.off {
+    background: #ccc;
+}
+
+/* =========================
+   🌙 MODO OSCURO
+========================= */
+.dark {
+    background: #111;
+    color: #fff;
+}
+
+.dark section {
+    background: #333;
+}
+
+.dark button {
+    background: #fff;
+    color: #000;
+}
+
+/* =========================
+   🌓 ALTO CONTRASTE
+========================= */
+.contraste {
+    background: #000 !important;
+    color: #ffff00 !important;
+}
+
+.contraste section {
+    background: #000 !important;
+    border: 2px solid yellow;
+}
+
+.contraste button {
+    background: yellow !important;
+    color: black !important;
+    font-weight: bold;
+}
+
+.contraste .luz {
+    border: 2px solid yellow;
+}

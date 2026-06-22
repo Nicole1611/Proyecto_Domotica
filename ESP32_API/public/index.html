@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Domótica </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>SISTEMA DOMÓTICO </h1>
+
+<!-- ================= MODO ================= -->
+<section>
+<h2>Modo</h2>
+
+<button onclick="cambiarModo(0)">Manual</button>
+<button onclick="cambiarModo(1)">Automático</button>
+
+<p id="modoActual"></p>
+</section>
+
+<!-- ================= HABITACIONES ================= -->
+<section>
+<h2>Habitaciones</h2>
+<div id="habitaciones"></div>
+</section>
+
+<!-- ================= LUCES ================= -->
+<section>
+<h2>Luces</h2>
+<div id="luces"></div>
+</section>
+
+<!-- ================= SENSORES ================= -->
+<section>
+<h2>Sensores (Tiempo real)</h2>
+<div id="sensores"></div>
+</section>
+
+<!-- ================= HISTORIAL ================= -->
+<section>
+<h2>Historial</h2>
+
+<table border="1">
+<thead>
+<tr>
+<th>Sensor</th>
+<th>Valor</th>
+<th>Tipo</th>
+<th>Fecha</th>
+</tr>
+</thead>
+<tbody id="tablaDatos"></tbody>
+</table>
+</section>
+
+<!-- ================= ACCESIBILIDAD ================= -->
+<section>
+<h2>Accesibilidad</h2>
+
+<section>
+
+    <button onclick="aumentar()">A+</button>
+    <button onclick="disminuir()">A-</button>
+
+    <!-- 🌙 MODO OSCURO -->
+    <button onclick="toggleOscuro()">Modo Nocturno</button>
+
+    <!-- 🌓 CONTRASTE -->
+    <button onclick="toggleContraste()">Contraste</button>
+
+   <!-- <button onclick="toggleVoz()">🔊 Voz</button>-->
+
+    <button onclick="toggleLecturaHover()">
+        Leer al pasar mouse
+    </button>
+
+    <button onclick="leerPaginaCompleta()">
+        Leer página
+    </button>
+
+</section>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
